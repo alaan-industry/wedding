@@ -32,18 +32,21 @@
     --font-display: 'Marcellus', 'Cormorant Garamond', ui-serif, Georgia, serif;
     --font-label: 'Montserrat', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
 
-    --color-ivory: #fbf8f2;
-    --color-paper: #f5efe4;
-    --color-linen: #ebe3d4;
-    --color-moss: #6b84a0;
-    --color-moss-light: #dbe4ee;
-    --color-moss-dark: #3d4e63;
-    --color-ink: #33404f;
+    --color-ivory: #f9fafb;
+    --color-paper: #eef2f5;
+    --color-linen: #dfe7ed;
+    --color-moss: #5f7a8c;
+    --color-moss-light: #dce6ec;
+    --color-moss-dark: #1b3a4b;
+    --color-ink: #1f3440;
     --color-ink-soft: #69727e;
     --color-sage: #9fb1c4;
-    --color-blush: #dcb7ab;
-    --color-blush-dark: #a8776b;
-    --color-gold: #c9b18a;
+    --color-blush: #d8a7a7;
+    --color-blush-dark: #94595e;
+    --color-trim: #8fa8b8;
+    --color-rose-light: #f2d4d0;
+    --color-champagne: #e8d9b5;
+    --color-mist: #e3eaee;
 
     --animate-float: float 6s ease-in-out infinite;
     --animate-shimmer: shimmer 3s linear infinite;
@@ -108,7 +111,7 @@ select:focus[data-flux-control] {
     background-color: var(--color-ivory);
     background-image:
         radial-gradient(ellipse at top, rgb(255 255 255 / 0.9), transparent 60%),
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .35 0 0 0 0 .25 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .25 0 0 0 0 .3 0 0 0 0 .38 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 @utility photo-frame {
@@ -222,9 +225,9 @@ select:focus[data-flux-control] {
     background:
         radial-gradient(circle at 32% 28%, rgb(255 255 255 / .95) 0 7%, rgb(255 255 255 / 0) 16%),
         radial-gradient(circle at 70% 76%, rgb(255 255 255 / .55) 0 4%, rgb(255 255 255 / 0) 10%),
-        radial-gradient(circle, rgb(255 255 255 / 0) 52%, rgb(107 132 160 / .22) 74%, rgb(220 183 171 / .5) 100%),
-        conic-gradient(from 210deg, rgb(220 183 171 / .2), rgb(107 132 160 / .2), rgb(196 216 206 / .2), rgb(220 183 171 / .2));
-    box-shadow: inset 0 0 14px rgb(255 255 255 / .55), 0 8px 16px -8px rgb(51 64 79 / .3);
+        radial-gradient(circle, rgb(255 255 255 / 0) 52%, rgb(143 168 184 / .22) 74%, rgb(216 167 167 / .5) 100%),
+        conic-gradient(from 210deg, rgb(216 167 167 / .2), rgb(143 168 184 / .2), rgb(196 216 206 / .2), rgb(216 167 167 / .2));
+    box-shadow: inset 0 0 14px rgb(255 255 255 / .55), 0 8px 16px -8px rgb(31 52 64 / .3);
     animation: bubble-wobble 3.2s ease-in-out infinite alternate;
 }
 

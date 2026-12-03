@@ -151,14 +151,14 @@ new class extends Component
 ?>
 
 @php
-    $inputClasses = 'w-full border-0 border-b border-gold bg-transparent px-0 py-3 text-xl text-ink placeholder:text-ink-soft/50 focus:border-moss-dark focus:outline-none focus:ring-0';
+    $inputClasses = 'w-full border-0 border-b border-trim bg-transparent px-0 py-3 text-xl text-ink placeholder:text-ink-soft/50 focus:border-moss-dark focus:outline-none focus:ring-0';
     $labelClasses = 'font-sans text-[0.65rem] uppercase tracking-[0.3em] text-blush-dark';
 @endphp
 
 <div>
     @if ($acceptsWishes)
-        <div class="relative mx-auto mb-14 max-w-xl border border-gold/60 bg-ivory px-6 py-10 shadow-[0_30px_70px_-35px_rgb(51_64_79/0.45)] sm:px-12">
-            <div class="pointer-events-none absolute inset-2 border border-gold/30"></div>
+        <div class="relative mx-auto mb-14 max-w-xl border border-trim/60 bg-ivory px-6 py-10 shadow-[0_30px_70px_-35px_rgb(31_52_64/0.45)] sm:px-12">
+            <div class="pointer-events-none absolute inset-2 border border-trim/30"></div>
 
             @if ($wishSent)
                 <div wire:key="wish-sent" class="relative text-center" data-test="wish-sent">
@@ -199,7 +199,7 @@ new class extends Component
             @foreach ($this->wishes as $wish)
                 @php($isHearted = in_array($wish->id, $this->heartedWishIds, true))
 
-                <figure wire:key="wish-{{ $wish->id }}" class="mb-6 break-inside-avoid border border-gold/50 bg-ivory px-6 py-7 shadow-[0_15px_40px_-30px_rgb(51_64_79/0.5)]">
+                <figure wire:key="wish-{{ $wish->id }}" class="mb-6 break-inside-avoid border border-trim/50 bg-ivory px-6 py-7 shadow-[0_15px_40px_-30px_rgb(31_52_64/0.5)]">
                     <span class="font-display text-5xl leading-none text-blush">&ldquo;</span>
                     <blockquote class="-mt-4 text-lg leading-relaxed text-ink">{{ $wish->message }}</blockquote>
                     <div class="mt-4 flex items-center justify-between gap-4">
