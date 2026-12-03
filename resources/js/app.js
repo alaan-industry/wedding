@@ -2,7 +2,7 @@ const random = (min, max) => min + Math.random() * (max - min);
 
 const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-const palette = ['#6b84a0', '#dbe4ee', '#dcb7ab', '#c9b18a', '#fbf8f2'];
+const palette = ['#8fa8b8', '#1b3a4b', '#d8a7a7', '#f2d4d0', '#e8d9b5'];
 
 const heartShape = new Path2D('M10 17C4 12 0 9 0 5A5 5 0 0 1 10 3a5 5 0 0 1 10 2c0 4-4 7-10 12Z');
 
@@ -69,7 +69,7 @@ function playParticles(pieces, duration) {
 }
 
 /**
- * A soft burst of sage, blush and gold petals, played when a guest accepts the invitation.
+ * A soft burst of dusty blue and rose petals, played when a guest accepts the invitation.
  */
 function celebrate() {
     playParticles(Array.from({ length: 160 }, () => ({
@@ -89,7 +89,7 @@ function celebrate() {
  * A handful of blush petals drifting down from a tapped flower.
  */
 function dropPetals(x, y) {
-    const colors = ['#d8b1a8', '#f3e2dc', '#c48f84', '#fbf1ec'];
+    const colors = ['#d8a7a7', '#f2d4d0', '#c48f8f', '#fbf1ec'];
 
     playParticles(Array.from({ length: 12 }, () => ({
         x: x + random(-12, 12),
@@ -110,7 +110,7 @@ function dropPetals(x, y) {
  * Hearts raining down the whole screen, unlocked by the easter eggs.
  */
 function rainHearts() {
-    const colors = ['#dcb7ab', '#c48f84', '#6b84a0', '#c9b18a'];
+    const colors = ['#d8a7a7', '#f2d4d0', '#8fa8b8', '#1b3a4b'];
 
     playParticles(Array.from({ length: 80 }, () => ({
         shape: 'heart',
@@ -458,7 +458,7 @@ window.merge = () => {
 
 console.log(
     '%cHey there, fellow developer! 👋%c\n\nThis invitation was hand-built by the groom.\nRun merge() here, or try ↑ ↑ ↓ ↓ ← → ← → B A on the page.',
-    'font: 600 16px Georgia, serif; color: #3d4e63',
+    'font: 600 16px Georgia, serif; color: #1b3a4b',
     'font: 13px ui-monospace, monospace; color: #6d7166',
 );
 

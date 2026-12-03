@@ -82,11 +82,11 @@ return [
         'title' => 'Formal Attire',
         'description' => 'Come dressed in your formal best — a suit, barong, polo with slacks, cocktail dress, or anything that feels elegant to you. We would love to see you in our wedding palette.',
         'palette' => [
-            ['name' => 'Champagne', 'hex' => '#E8D9B5'],
             ['name' => 'Dark Blue', 'hex' => '#1B3A4B'],
             ['name' => 'Dusty Blue', 'hex' => '#8FA8B8'],
             ['name' => 'Dusty Rose', 'hex' => '#D8A7A7'],
             ['name' => 'Light Rose', 'hex' => '#F2D4D0'],
+            ['name' => 'Champagne', 'hex' => '#E8D9B5'],
         ],
         'avoid' => 'Kindly avoid white, which we reserve for the bride.',
     ],

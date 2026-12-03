@@ -10,7 +10,7 @@
 
     <h2 class="mt-3 font-display text-4xl leading-tight text-moss-dark sm:text-5xl">{{ $title }}</h2>
 
-    <div class="mt-4 flex items-center gap-1 text-gold">
+    <div class="mt-4 flex items-center gap-1 text-trim">
         <span class="h-px w-14 bg-current"></span>
         <x-wedding.sprig class="h-16 w-6 rotate-90 text-moss" filled />
         <span class="h-px w-14 bg-current"></span>

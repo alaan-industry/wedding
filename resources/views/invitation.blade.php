@@ -15,9 +15,9 @@
 
     $heroPhotoSets = $wedding->heroPhotoSets();
     $heroPanels = [
-        ['eyebrow' => 'Save the date', 'title' => $ceremonyStartsAt->format('m · d · Y'), 'tone' => 'from-moss-light via-paper to-linen', 'frame' => 'z-10 -mr-3 sm:-mr-4', 'aspect' => 'aspect-[2/3]', 'shadow' => 'shadow-[0_25px_50px_-30px_rgb(51_64_79/0.6)]', 'depth' => 14, 'float' => 'animation-duration: 8s; animation-delay: 0s', 'shine' => '0s'],
-        ['eyebrow' => 'Forever begins', 'title' => $wedding->monogram(), 'tone' => 'from-blush/60 via-paper to-ivory', 'frame' => 'z-20', 'aspect' => 'aspect-[3/5]', 'shadow' => 'shadow-[0_35px_60px_-25px_rgb(51_64_79/0.7)]', 'depth' => 24, 'float' => 'animation-duration: 9s; animation-delay: -3s', 'shine' => '2.5s', 'script' => true],
-        ['eyebrow' => 'Panabo City', 'title' => config('wedding.ceremony.name'), 'tone' => 'from-sage/45 via-paper to-linen', 'frame' => 'z-10 -ml-3 sm:-ml-4', 'aspect' => 'aspect-[2/3]', 'shadow' => 'shadow-[0_25px_50px_-30px_rgb(51_64_79/0.6)]', 'depth' => 14, 'float' => 'animation-duration: 8s; animation-delay: -4s', 'shine' => '5s'],
+        ['eyebrow' => 'Save the date', 'title' => $ceremonyStartsAt->format('m · d · Y'), 'tone' => 'from-moss-light via-paper to-linen', 'frame' => 'z-10 -mr-3 sm:-mr-4', 'aspect' => 'aspect-[2/3]', 'shadow' => 'shadow-[0_25px_50px_-30px_rgb(31_52_64/0.6)]', 'depth' => 14, 'float' => 'animation-duration: 8s; animation-delay: 0s', 'shine' => '0s'],
+        ['eyebrow' => 'Forever begins', 'title' => $wedding->monogram(), 'tone' => 'from-blush/60 via-paper to-ivory', 'frame' => 'z-20', 'aspect' => 'aspect-[3/5]', 'shadow' => 'shadow-[0_35px_60px_-25px_rgb(31_52_64/0.7)]', 'depth' => 24, 'float' => 'animation-duration: 9s; animation-delay: -3s', 'shine' => '2.5s', 'script' => true],
+        ['eyebrow' => 'Panabo City', 'title' => config('wedding.ceremony.name'), 'tone' => 'from-sage/45 via-paper to-linen', 'frame' => 'z-10 -ml-3 sm:-ml-4', 'aspect' => 'aspect-[2/3]', 'shadow' => 'shadow-[0_25px_50px_-30px_rgb(31_52_64/0.6)]', 'depth' => 14, 'float' => 'animation-duration: 8s; animation-delay: -4s', 'shine' => '5s'],
     ];
 @endphp
 
@@ -65,7 +65,7 @@
             aria-label="Open the invitation"
         >
             {{-- Back of the envelope --}}
-            <span class="absolute inset-0 rounded-md bg-linen shadow-[0_30px_60px_-25px_rgb(51_64_79/0.45)]"></span>
+            <span class="absolute inset-0 rounded-md bg-linen shadow-[0_30px_60px_-25px_rgb(31_52_64/0.45)]"></span>
 
             {{-- The letter inside --}}
             <span class="envelope-letter absolute inset-x-[6%] top-[6%] bottom-[6%] flex flex-col items-center justify-center rounded-sm border border-moss-light/70 bg-ivory px-4 text-center" :class="open ? 'z-20' : 'z-10'">
@@ -82,7 +82,7 @@
             <span class="envelope-flap absolute inset-x-0 top-0 h-[62%] bg-linen [clip-path:polygon(0_0,100%_0,50%_100%)]" :class="open ? 'z-0' : 'z-40'"></span>
 
             {{-- Wax seal --}}
-            <span class="envelope-seal absolute top-[62%] left-1/2 z-50 flex size-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[radial-gradient(circle_at_35%_30%,#e6c4b9,#a8776b_70%)] shadow-[0_6px_14px_rgb(0_0_0/0.25),inset_0_-3px_6px_rgb(0_0_0/0.25),inset_0_3px_6px_rgb(255_255_255/0.25)] transition group-hover:scale-105">
+            <span class="envelope-seal absolute top-[62%] left-1/2 z-50 flex size-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[radial-gradient(circle_at_35%_30%,#f2d4d0,#94595e_70%)] shadow-[0_6px_14px_rgb(0_0_0/0.25),inset_0_-3px_6px_rgb(0_0_0/0.25),inset_0_3px_6px_rgb(255_255_255/0.25)] transition group-hover:scale-105">
                 <span class="absolute inset-1.5 rounded-full border border-ivory/40"></span>
                 <span class="font-script text-2xl text-ivory">{{ str_replace(' ', '', $wedding->monogram()) }}</span>
             </span>
@@ -97,7 +97,7 @@
         x-init="scrolled = window.scrollY > 40"
         @scroll.window="scrolled = window.scrollY > 40"
         class="fixed inset-x-0 top-0 z-40 transition duration-500"
-        :class="scrolled ? 'bg-ivory/90 shadow-[0_10px_30px_-20px_rgb(51_64_79/0.35)] backdrop-blur-md' : 'bg-transparent'"
+        :class="scrolled ? 'bg-ivory/90 shadow-[0_10px_30px_-20px_rgb(31_52_64/0.35)] backdrop-blur-md' : 'bg-transparent'"
     >
         <nav class="mx-auto flex max-w-6xl items-center justify-between gap-6 px-6 py-3 font-sans text-[0.7rem] tracking-[0.12em] text-ink-soft lg:grid lg:grid-cols-[1fr_auto_1fr] xl:gap-10">
             <div class="hidden items-center justify-end gap-6 lg:flex xl:gap-8">
@@ -110,8 +110,8 @@
             </div>
 
             <a href="#top" class="group relative flex h-14 w-28 flex-col items-center justify-center" aria-label="Back to top">
-                <span class="absolute inset-0 rounded-[50%] border border-gold/80 bg-ivory/70 transition group-hover:bg-ivory"></span>
-                <span class="absolute inset-1 rounded-[50%] border border-gold/40"></span>
+                <span class="absolute inset-0 rounded-[50%] border border-trim/80 bg-ivory/70 transition group-hover:bg-ivory"></span>
+                <span class="absolute inset-1 rounded-[50%] border border-trim/40"></span>
                 <x-wedding.posy class="absolute -top-2 -left-3 w-9 text-blush-dark/70" />
                 <span class="relative font-script text-2xl leading-none text-moss-dark">{{ $wedding->monogram() }}</span>
                 <span class="relative mt-0.5 text-[0.45rem] uppercase tracking-[0.35em] text-blush-dark">Wedding</span>
@@ -131,7 +131,7 @@
             type="button"
             x-data="music(@js($musicUrl))"
             @click="toggle()"
-            class="fixed right-4 bottom-4 z-40 flex size-12 cursor-pointer items-center justify-center rounded-full border border-moss/30 bg-ivory/90 text-moss-dark shadow-[0_10px_30px_-12px_rgb(51_64_79/0.5)] backdrop-blur-md transition hover:scale-105 sm:right-6 sm:bottom-6"
+            class="fixed right-4 bottom-4 z-40 flex size-12 cursor-pointer items-center justify-center rounded-full border border-moss/30 bg-ivory/90 text-moss-dark shadow-[0_10px_30px_-12px_rgb(31_52_64/0.5)] backdrop-blur-md transition hover:scale-105 sm:right-6 sm:bottom-6"
             :aria-pressed="playing.toString()"
             :aria-label="(playing ? 'Pause ' : 'Play ') + @js(config('wedding.music.title'))"
             data-test="music-toggle"
@@ -149,9 +149,10 @@
         {{-- Hero --}}
         <section id="top" class="relative isolate overflow-hidden px-6 pt-28 pb-6 sm:pb-20 lg:flex lg:min-h-svh lg:items-center lg:pt-24">
             <div class="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
-                <img src="{{ asset('images/hero-sky.jpg') }}" alt="" class="size-full object-cover object-[center_70%]" fetchpriority="high" />
-                <div class="absolute inset-0 bg-ivory/30"></div>
-                <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-ivory to-transparent"></div>
+                <img src="{{ asset('images/hero-bg.jpg') }}" alt="" class="size-full object-cover object-center saturate-[.6]" fetchpriority="high" />
+                <div class="absolute inset-0 bg-mist/75 lg:bg-transparent lg:bg-gradient-to-r lg:from-mist lg:via-mist/85 lg:to-mist/40"></div>
+                <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,var(--color-mist)_15%,transparent_60%)]"></div>
+                <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-mist to-transparent"></div>
                 <div class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-ivory to-transparent sm:h-40"></div>
             </div>
             <x-wedding.sprig class="pointer-events-none absolute top-16 -left-10 h-[28rem] w-40 -rotate-[28deg] text-moss/15 sm:left-4" />
@@ -178,7 +179,7 @@
                     <span class="absolute" :style="`left: ${burst.x}px; top: ${burst.y}px`">
                         <span class="bubble-ring absolute block size-14 rounded-full border-2 border-white/80"></span>
                         @foreach (range(0, 7) as $droplet)
-                            <span class="bubble-particle absolute block rounded-full {{ $droplet % 2 ? 'size-1.5' : 'size-2.5' }}" style="--angle: {{ $droplet * 45 + ($droplet % 2) * 15 }}deg; --distance: {{ 34 + ($droplet % 3) * 14 }}px; background: {{ $droplet % 3 ? 'rgb(220 183 171 / 0.8)' : 'rgb(107 132 160 / 0.7)' }};"></span>
+                            <span class="bubble-particle absolute block rounded-full {{ $droplet % 2 ? 'size-1.5' : 'size-2.5' }}" style="--angle: {{ $droplet * 45 + ($droplet % 2) * 15 }}deg; --distance: {{ 34 + ($droplet % 3) * 14 }}px; background: {{ $droplet % 3 ? 'rgb(216 167 167 / 0.8)' : 'rgb(143 168 184 / 0.7)' }};"></span>
                         @endforeach
                     </span>
                 </template>
@@ -189,7 +190,7 @@
                             <button
                                 type="button"
                                 @click="note = null"
-                                class="bubble-note absolute z-30 w-64 cursor-pointer border border-gold/60 bg-ivory/95 px-5 py-4 text-left shadow-[0_20px_40px_-20px_rgb(51_64_79/0.45)] backdrop-blur-sm"
+                                class="bubble-note absolute z-30 w-64 cursor-pointer border border-trim/60 bg-ivory/95 px-5 py-4 text-left shadow-[0_20px_40px_-20px_rgb(31_52_64/0.45)] backdrop-blur-sm"
                                 :style="`left: ${note.x}px; top: ${note.y}px`"
                                 data-test="bubble-note"
                             >
@@ -223,7 +224,7 @@
 
                     <div class="mt-8 flex items-center gap-3 sm:gap-5">
                         <span class="font-display text-xl whitespace-nowrap text-ink min-[360px]:text-2xl sm:text-3xl">{{ $ceremonyStartsAt->format('F j, Y') }}</span>
-                        <span class="h-8 w-px bg-gold"></span>
+                        <span class="h-8 w-px bg-trim"></span>
                         <span class="font-sans text-[0.7rem] leading-5 uppercase tracking-[0.25em] text-ink-soft">
                             {{ $ceremonyStartsAt->format('l') }}<br>{{ $ceremonyStartsAt->format('g:i A') }}
                         </span>
@@ -238,7 +239,7 @@
                     @endif
 
                     <div class="mt-9 flex flex-wrap items-center justify-center gap-6 lg:justify-start">
-                        <a href="#rsvp" class="bg-moss-dark px-7 py-3.5 font-sans text-[0.7rem] uppercase tracking-[0.25em] text-ivory shadow-[0_12px_25px_-12px_rgb(51_64_79/0.6)] transition hover:-translate-y-0.5 hover:bg-ink">
+                        <a href="#rsvp" class="bg-moss-dark px-7 py-3.5 font-sans text-[0.7rem] uppercase tracking-[0.25em] text-ivory shadow-[0_12px_25px_-12px_rgb(31_52_64/0.6)] transition hover:-translate-y-0.5 hover:bg-ink">
                             RSVP by {{ $wedding->rsvpDeadline()->format('F j') }}
                         </a>
                         <a href="#story" class="group inline-flex items-center gap-2 font-sans text-[0.7rem] uppercase tracking-[0.25em] text-moss-dark">
@@ -265,7 +266,7 @@
                                                     @if ($photoIndex === 0) src="{{ $photoUrl }}" @endif
                                                     :src="loaded[{{ $index }}][{{ $photoIndex }}] ? @js($photoUrl) : null"
                                                     alt="{{ $wedding->coupleNames() }}"
-                                                    class="absolute inset-0 size-full object-cover transition duration-[1800ms] ease-out {{ $photoIndex === 0 ? 'scale-100 opacity-100' : 'scale-105 opacity-0' }}"
+                                                    class="absolute inset-0 size-full object-cover saturate-[.7] sepia-[.08] transition duration-[1800ms] ease-out {{ $photoIndex === 0 ? 'scale-100 opacity-100' : 'scale-105 opacity-0' }}"
                                                     :class="photoClasses({{ $index }}, {{ $photoIndex }})"
                                                     @if ($photoIndex > 0) aria-hidden="true" @endif
                                                     :aria-hidden="(current[{{ $index }}] !== {{ $photoIndex }}).toString()"
@@ -273,6 +274,7 @@
                                                 />
                                             @endforeach
                                         </div>
+                                        <span class="pointer-events-none absolute inset-0 bg-blush/30 mix-blend-soft-light" aria-hidden="true"></span>
                                     @else
                                         <div class="flex size-full flex-col items-center justify-center bg-gradient-to-b px-3 text-center sm:px-4 {{ $panel['tone'] }}" data-test="photo-placeholder">
                                             <x-wedding.sprig class="h-14 w-5 text-moss/40 sm:h-32 sm:w-12" filled />
@@ -288,7 +290,7 @@
 
                     <x-wedding.posy class="pointer-events-none absolute top-[10%] -left-2 z-30 w-16 text-blush-dark/80 sm:-left-6 sm:w-28" />
                     <x-wedding.sprig class="pointer-events-none absolute right-0 bottom-[8%] z-30 h-28 w-10 rotate-[200deg] text-moss/70 sm:-right-2 sm:h-36 sm:w-14" />
-                    <x-wedding.posy class="pointer-events-none absolute top-[78%] left-[26%] z-30 w-12 -scale-x-100 text-gold sm:w-24" />
+                    <x-wedding.posy class="pointer-events-none absolute top-[78%] left-[26%] z-30 w-12 -scale-x-100 text-trim sm:w-24" />
                 </div>
             </div>
         </section>
@@ -307,7 +309,7 @@
                             </div>
                         @endif
                     </div>
-                    <svg class="pointer-events-none absolute inset-0 size-full text-gold" viewBox="0 0 100 100" preserveAspectRatio="none" fill="none" aria-hidden="true">
+                    <svg class="pointer-events-none absolute inset-0 size-full text-trim" viewBox="0 0 100 100" preserveAspectRatio="none" fill="none" aria-hidden="true">
                         <polygon points="25,3 75,3 99,50 75,97 25,97 1,50" stroke="currentColor" stroke-width=".5" vector-effect="non-scaling-stroke" />
                         <polygon points="25,3 75,3 99,50 75,97 25,97 1,50" stroke="currentColor" stroke-width=".5" vector-effect="non-scaling-stroke" transform="rotate(10 50 50)" opacity=".6" />
                     </svg>
@@ -319,7 +321,7 @@
                 <div class="reveal text-center lg:text-left" x-data x-intersect.once="$el.classList.add('is-visible')">
                     <div class="flex items-center justify-center gap-5 lg:justify-start">
                         <p class="font-display text-3xl text-moss-dark sm:text-4xl">{{ $wedding->coupleNames() }}</p>
-                        <span class="hidden h-px w-16 bg-gold sm:block"></span>
+                        <span class="hidden h-px w-16 bg-trim sm:block"></span>
                     </div>
                     <p class="mt-2 text-lg italic text-ink-soft">are counting down to forever</p>
 
@@ -351,7 +353,7 @@
                         @endforeach
                     </div>
 
-                    <a href="{{ route('calendar') }}" class="mt-10 inline-flex items-center gap-2 font-sans text-[0.7rem] uppercase tracking-[0.25em] text-moss-dark underline decoration-gold underline-offset-8 transition hover:decoration-moss-dark">
+                    <a href="{{ route('calendar') }}" class="mt-10 inline-flex items-center gap-2 font-sans text-[0.7rem] uppercase tracking-[0.25em] text-moss-dark underline decoration-trim underline-offset-8 transition hover:decoration-moss-dark">
                         <flux:icon.calendar-days variant="micro" />
                         Add to my calendar
                     </a>
@@ -368,7 +370,7 @@
             </x-wedding.section-heading>
 
             <div class="mx-auto mt-16 grid max-w-4xl gap-8 md:grid-cols-2">
-                <figure class="reveal flex flex-col overflow-hidden bg-[#2b3746] shadow-[0_30px_60px_-30px_rgb(51_64_79/0.7)]" x-data x-intersect.once="$el.classList.add('is-visible')">
+                <figure class="reveal flex flex-col overflow-hidden bg-moss-dark shadow-[0_30px_60px_-30px_rgb(31_52_64/0.7)]" x-data x-intersect.once="$el.classList.add('is-visible')">
                     <div class="flex items-center gap-1.5 border-b border-white/10 px-4 py-3">
                         <span class="size-2.5 rounded-full bg-blush/70"></span>
                         <span class="size-2.5 rounded-full bg-moss-light/70"></span>
@@ -384,7 +386,7 @@
                     <figcaption class="border-t border-white/10 px-5 py-4 font-sans text-[0.65rem] uppercase tracking-[0.3em] text-ivory/50">From the groom · Programmer</figcaption>
                 </figure>
 
-                <figure class="reveal relative flex flex-col border border-gold/60 bg-ivory p-8 shadow-[0_30px_60px_-30px_rgb(51_64_79/0.45)] [transition-delay:150ms]" x-data x-intersect.once="$el.classList.add('is-visible')">
+                <figure class="reveal relative flex flex-col border border-trim/60 bg-ivory p-8 shadow-[0_30px_60px_-30px_rgb(31_52_64/0.45)] [transition-delay:150ms]" x-data x-intersect.once="$el.classList.add('is-visible')">
                     <p class="font-sans text-[0.6rem] uppercase tracking-[0.35em] text-blush-dark">Office of the Heart · Memorandum</p>
                     <p class="mt-4 font-display text-2xl text-moss-dark">Notice of Lifetime Appointment</p>
 
@@ -490,7 +492,7 @@
                             >
                                 <div
                                     class="photo-frame size-full bg-linen transition-shadow duration-500"
-                                    :class="offset({{ $loop->index }}) === 0 ? 'shadow-[0_30px_60px_-25px_rgb(51_64_79/0.7)]' : 'shadow-[0_15px_30px_-20px_rgb(51_64_79/0.4)]'"
+                                    :class="offset({{ $loop->index }}) === 0 ? 'shadow-[0_30px_60px_-25px_rgb(31_52_64/0.7)]' : 'shadow-[0_15px_30px_-20px_rgb(31_52_64/0.4)]'"
                                 >
                                     <img
                                         @if (in_array($loop->index, $preloadedAdventureIndexes, true)) src="{{ $photo['url'] }}" @endif
@@ -528,7 +530,7 @@
 
                         <p class="min-w-20 text-center font-sans text-xs tabular-nums tracking-[0.25em] text-ink-soft" aria-live="polite">
                             <span x-text="String(current + 1).padStart(2, '0')">{{ str_pad((string) ($adventureStartIndex + 1), 2, '0', STR_PAD_LEFT) }}</span>
-                            <span class="text-gold">/</span>
+                            <span class="text-trim">/</span>
                             {{ str_pad((string) count($adventurePhotos), 2, '0', STR_PAD_LEFT) }}
                         </p>
 
@@ -556,8 +558,8 @@
                     ['label' => 'The Ceremony', 'icon' => 'heart', 'venue' => config('wedding.ceremony'), 'time' => $ceremonyStartsAt],
                     ['label' => 'The Reception', 'icon' => 'sparkles', 'venue' => config('wedding.reception'), 'time' => $receptionStartsAt],
                 ] as $event)
-                    <article class="reveal relative flex flex-col items-center bg-ivory px-5 py-14 text-center sm:px-8 shadow-[0_25px_50px_-30px_rgb(51_64_79/0.45)]" x-data x-intersect.once="$el.classList.add('is-visible')">
-                        <span class="pointer-events-none absolute inset-3 border border-gold/50"></span>
+                    <article class="reveal relative flex flex-col items-center bg-ivory px-5 py-14 text-center sm:px-8 shadow-[0_25px_50px_-30px_rgb(31_52_64/0.45)]" x-data x-intersect.once="$el.classList.add('is-visible')">
+                        <span class="pointer-events-none absolute inset-3 border border-trim/50"></span>
                         <x-wedding.posy class="pointer-events-none absolute -top-5 -right-1 w-16 text-blush-dark/70 sm:-right-5 sm:w-20" />
                         <span class="flex size-14 items-center justify-center rounded-full bg-moss-light/60 text-moss-dark">
                             <flux:icon :icon="$event['icon']" variant="outline" class="size-6" />
@@ -565,7 +567,7 @@
                         <p class="mt-6 font-sans text-[0.7rem] uppercase tracking-[0.35em] text-blush-dark">{{ $event['label'] }}</p>
                         <p class="mt-3 font-display text-4xl text-moss-dark">{{ $event['time']->format('g:i A') }}</p>
                         <p class="mt-1 italic text-ink-soft">{{ $event['time']->format('l, F j, Y') }}</p>
-                        <x-wedding.ornament class="my-6 h-4 w-32 max-w-full text-gold" />
+                        <x-wedding.ornament class="my-6 h-4 w-32 max-w-full text-trim" />
                         <p class="font-display text-2xl text-ink">{{ $event['venue']['name'] }}</p>
                         <p class="mt-1 text-base text-ink-soft">{{ $event['venue']['address'] }}</p>
                         <a href="{{ $event['venue']['map_url'] }}" target="_blank" rel="noopener" class="relative mt-8 inline-flex items-center gap-2 bg-moss-dark px-5 py-3 font-sans text-[0.7rem] uppercase tracking-[0.2em] text-ivory transition hover:bg-ink sm:px-6 sm:tracking-[0.25em]">
@@ -582,7 +584,7 @@
             <x-wedding.section-heading eyebrow="Order of the day" title="Schedule" />
 
             <ol class="relative mx-auto mt-16 w-fit max-w-xl">
-                <span class="absolute top-2 bottom-2 left-[6.75rem] w-px -translate-x-1/2 bg-gold/70 sm:left-[9rem]"></span>
+                <span class="absolute top-2 bottom-2 left-[6.75rem] w-px -translate-x-1/2 bg-trim/70 sm:left-[9rem]"></span>
 
                 @foreach (config('wedding.timeline') as $moment)
                     <li class="reveal relative grid grid-cols-[5.5rem_1fr] gap-x-10 pb-12 last:pb-0 sm:grid-cols-[7rem_1fr] sm:gap-x-16" x-data x-intersect.once="$el.classList.add('is-visible')">
@@ -606,7 +608,7 @@
             <div class="reveal mx-auto mt-12 flex max-w-xl flex-wrap justify-center gap-6" x-data x-intersect.once="$el.classList.add('is-visible')">
                 @foreach (config('wedding.dress_code.palette') as $swatch)
                     <div class="flex flex-col items-center gap-3">
-                        <span class="size-16 rounded-full border-4 border-ivory shadow-md ring-1 ring-gold" style="background-color: {{ $swatch['hex'] }}"></span>
+                        <span class="size-16 rounded-full border-4 border-ivory shadow-md ring-1 ring-trim" style="background-color: {{ $swatch['hex'] }}"></span>
                         <span class="font-sans text-[0.6rem] uppercase tracking-[0.25em] text-ink-soft">{{ $swatch['name'] }}</span>
                     </div>
                 @endforeach
@@ -650,8 +652,8 @@
                 @if ($invitation)
                     <livewire:rsvp :invitation="$invitation" />
                 @else
-                    <div class="relative border border-gold/60 bg-ivory px-6 py-10 text-center shadow-[0_30px_70px_-35px_rgb(51_64_79/0.45)] sm:px-12 sm:py-14" data-test="personal-link-note">
-                        <div class="pointer-events-none absolute inset-2 border border-gold/30"></div>
+                    <div class="relative border border-trim/60 bg-ivory px-6 py-10 text-center shadow-[0_30px_70px_-35px_rgb(31_52_64/0.45)] sm:px-12 sm:py-14" data-test="personal-link-note">
+                        <div class="pointer-events-none absolute inset-2 border border-trim/30"></div>
 
                         <div class="relative">
                             <p class="font-display text-4xl text-moss-dark">RSVP is by personal invitation</p>
@@ -678,7 +680,7 @@
         <section id="faq" class="scroll-mt-16 bg-paper/70 px-6 py-24 sm:py-32">
             <x-wedding.section-heading eyebrow="Good to know" title="Questions" />
 
-            <div class="mx-auto mt-14 max-w-2xl divide-y divide-gold/50 border-y border-gold/50">
+            <div class="mx-auto mt-14 max-w-2xl divide-y divide-trim/50 border-y border-trim/50">
                 @foreach (config('wedding.faqs') as $faq)
                     <details class="group py-6" name="faq">
                         <summary class="flex cursor-pointer list-none items-center justify-between gap-6 font-display text-lg text-moss-dark">

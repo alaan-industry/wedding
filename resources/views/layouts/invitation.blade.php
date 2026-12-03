@@ -11,7 +11,7 @@
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <meta name="theme-color" content="#fbf8f2" />
+        <meta name="theme-color" content="#f9fafb" />
 
         <title>{{ $title }}</title>
         <meta name="description" content="{{ $description }}" />
@@ -48,7 +48,7 @@
 
         @vite(['resources/css/app.css', 'resources/js/app.js'])
     </head>
-    <body class="paper-texture min-h-screen overflow-x-clip font-serif [--font-sans:var(--font-label)] text-ink antialiased selection:bg-blush/50">
+    <body class="paper-texture min-h-screen overflow-x-clip font-serif [--font-sans:var(--font-label)] text-ink antialiased selection:bg-rose-light">
         {{ $slot }}
     </body>
 </html>

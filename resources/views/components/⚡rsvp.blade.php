@@ -226,15 +226,15 @@ new class extends Component
 ?>
 
 @php
-    $inputClasses = 'w-full border-0 border-b border-gold bg-transparent px-0 py-3 text-xl text-ink placeholder:text-ink-soft/50 focus:border-moss-dark focus:outline-none focus:ring-0';
+    $inputClasses = 'w-full border-0 border-b border-trim bg-transparent px-0 py-3 text-xl text-ink placeholder:text-ink-soft/50 focus:border-moss-dark focus:outline-none focus:ring-0';
     $labelClasses = 'font-sans text-[0.65rem] uppercase tracking-[0.3em] text-blush-dark';
     $primaryButton = 'inline-flex items-center justify-center gap-2 bg-moss-dark px-8 py-3 font-sans text-xs uppercase tracking-[0.3em] text-ivory transition hover:bg-ink disabled:opacity-60';
     $ghostButton = 'inline-flex items-center gap-2 font-sans text-xs uppercase tracking-[0.3em] text-ink-soft transition hover:text-moss';
     $wedding = app(\App\Support\Wedding::class);
 @endphp
 
-<div class="relative border border-gold/60 bg-ivory px-6 py-10 shadow-[0_30px_70px_-35px_rgb(51_64_79/0.45)] sm:px-12 sm:py-14">
-    <div class="pointer-events-none absolute inset-2 border border-gold/30"></div>
+<div class="relative border border-trim/60 bg-ivory px-6 py-10 shadow-[0_30px_70px_-35px_rgb(31_52_64/0.45)] sm:px-12 sm:py-14">
+    <div class="pointer-events-none absolute inset-2 border border-trim/30"></div>
 
     @if ($step === 'choice')
         <div wire:key="step-choice" class="relative text-center">
@@ -325,7 +325,7 @@ new class extends Component
             @endif
 
             <label class="flex cursor-pointer items-center gap-3 text-ink-soft">
-                <input type="checkbox" wire:model="shareMessage" class="size-4 rounded-sm border-moss/50 text-moss accent-[#3d4e63] focus:ring-moss" />
+                <input type="checkbox" wire:model="shareMessage" class="size-4 rounded-sm border-moss/50 text-moss accent-moss-dark focus:ring-moss" />
                 <span>Share my wish on the wall of wishes</span>
             </label>
 

@@ -13,27 +13,27 @@
 <svg {{ $attributes }} viewBox="0 0 120 580" fill="none" aria-hidden="true" x-data="sideFlowers">
     <defs>
         <radialGradient id="{{ $id }}-petal" cx="50%" cy="85%" r="80%">
-            <stop offset="0%" stop-color="#c48f84" />
-            <stop offset="55%" stop-color="#d8b1a8" />
+            <stop offset="0%" stop-color="#c48f8f" />
+            <stop offset="55%" stop-color="#d8a7a7" />
             <stop offset="100%" stop-color="#f3e2dc" />
         </radialGradient>
         <radialGradient id="{{ $id }}-petal-light" cx="50%" cy="85%" r="80%">
-            <stop offset="0%" stop-color="#d8b1a8" />
+            <stop offset="0%" stop-color="#d8a7a7" />
             <stop offset="100%" stop-color="#fbf1ec" />
         </radialGradient>
         <linearGradient id="{{ $id }}-leaf-fill" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stop-color="#7d93a8" />
+            <stop offset="0%" stop-color="#8fa8b8" />
             <stop offset="100%" stop-color="#b3c2d1" />
         </linearGradient>
 
         <g id="{{ $id }}-flower">
             @foreach ([0, 60, 120, 180, 240, 300] as $angle)
-                <circle cy="-22" r="17" transform="rotate({{ $angle }})" fill="url(#{{ $id }}-petal-light)" stroke="#c48f84" stroke-opacity=".35" stroke-width=".8" />
+                <circle cy="-22" r="17" transform="rotate({{ $angle }})" fill="url(#{{ $id }}-petal-light)" stroke="#c48f8f" stroke-opacity=".35" stroke-width=".8" />
             @endforeach
             @foreach ([30, 102, 174, 246, 318] as $angle)
-                <circle cy="-13" r="11" transform="rotate({{ $angle }})" fill="url(#{{ $id }}-petal)" stroke="#b07d72" stroke-opacity=".4" stroke-width="1" />
+                <circle cy="-13" r="11" transform="rotate({{ $angle }})" fill="url(#{{ $id }}-petal)" stroke="#b07d7d" stroke-opacity=".4" stroke-width="1" />
             @endforeach
-            <circle r="9" fill="#c48f84" />
+            <circle r="9" fill="#c48f8f" />
             @foreach ([0, 60, 120, 180, 240, 300] as $angle)
                 <circle cy="-4.5" r="1.3" transform="rotate({{ $angle }})" fill="#f3e2dc" />
             @endforeach
@@ -47,9 +47,9 @@
 
         <g id="{{ $id }}-blossom">
             @foreach ([0, 72, 144, 216, 288] as $angle)
-                <circle cy="-5.5" r="4" transform="rotate({{ $angle }})" fill="#fbf8f2" stroke="#ebe3d4" stroke-width=".8" />
+                <circle cy="-5.5" r="4" transform="rotate({{ $angle }})" fill="#f2d4d0" stroke="#d8a7a7" stroke-width=".8" />
             @endforeach
-            <circle r="2.4" fill="#c9b18a" />
+            <circle r="2.4" fill="#e8d9b5" />
         </g>
     </defs>
 
